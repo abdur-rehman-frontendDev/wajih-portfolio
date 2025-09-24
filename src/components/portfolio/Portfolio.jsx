@@ -41,7 +41,7 @@ const Portfolio = () => {
       description:
         'Oversaw Shopify site functionality with mobile and cross-browser compatibility, managed product listings, inventory, and promotions, and coordinated customer support to ensure high service standards.',
       technologies: 'Shopify | CSS',
-      link: 'https://www.hussainrehar.com/',
+      link: 'https://rajasahib.com/',
     },
     ];
 
