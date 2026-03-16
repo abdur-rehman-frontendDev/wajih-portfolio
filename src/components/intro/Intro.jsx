@@ -25,7 +25,7 @@ const Intro = () => {
             <article className="about__card">
               <VscFolderLibrary className="about__icon" />
               <h5>Projects</h5>
-              <small>10+ Completed Projects</small>
+              <small>20+ Completed Projects</small>
             </article>
           </div>
           <p>Shopify and WordPress Expert with 4+ years of experience delivering high-converting eCommerce solutions. Specialized
